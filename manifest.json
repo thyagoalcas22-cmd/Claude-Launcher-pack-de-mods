@@ -90,13 +90,7 @@
       "url": "pack/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
       "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0",
       "size": 1131265
-    },
-    {
-      "path": "resourcepacks/Crispy_Hud_V1.01.zip",
-      "url": "pack/resourcepacks/Crispy_Hud_V1.01.zip",
-      "sha1": "d3f60abf732a7cb2fd595bb1d483fbee6a63b2a3",
-      "size": 35848
     }
   ],
-  "version": "59b6e26"
+  "version": "07f477f"
 }
