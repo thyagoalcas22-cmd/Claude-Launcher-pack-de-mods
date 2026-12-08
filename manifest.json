@@ -14,12 +14,6 @@
       "size": 2845602
     },
     {
-      "path": "mods/e4all-fabric-2.3.0.jar",
-      "url": "pack/mods/e4all-fabric-2.3.0.jar",
-      "sha1": "8f5e288704bd2e0cb8655621ba7fef09c984573c",
-      "size": 890065
-    },
-    {
       "path": "mods/fabric-api-0.116.18+1.21.1.jar",
       "url": "pack/mods/fabric-api-0.116.18%2B1.21.1.jar",
       "sha1": "584d303f646287ee6be059ecb2fc451255be9ee9",
@@ -92,5 +86,5 @@
       "size": 1131265
     }
   ],
-  "version": "07f477f"
+  "version": "dcbe0cc"
 }
