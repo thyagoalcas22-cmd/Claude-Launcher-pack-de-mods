@@ -68,6 +68,12 @@
       "size": 5389006
     },
     {
+      "path": "mods/watermedia-3.0.4.jar",
+      "url": "pack/mods/watermedia-3.0.4.jar",
+      "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
+      "size": 3481766
+    },
+    {
       "path": "mods/WebDisplays-Unofficial-Port-fabric-1.21.1.jar",
       "url": "pack/mods/WebDisplays-Unofficial-Port-fabric-1.21.1.jar",
       "sha1": "3aefc7fd7230b1b277478c4ce157249e2b713e0e",
@@ -86,5 +92,5 @@
       "size": 1131265
     }
   ],
-  "version": "2272464"
+  "version": "b836c84"
 }
