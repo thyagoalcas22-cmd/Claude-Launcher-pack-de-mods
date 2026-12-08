@@ -8,6 +8,12 @@
       "size": 600949
     },
     {
+      "path": "mods/claudesafio-4-menu-1.0.0.jar",
+      "url": "pack/mods/claudesafio-4-menu-1.0.0.jar",
+      "sha1": "4f779122f72f9b20c1817e784719946a682d33f4",
+      "size": 8632487
+    },
+    {
       "path": "mods/CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
       "url": "pack/mods/CustomPlayerModels-Fabric-1.21-0.6.27a.jar",
       "sha1": "bc902bd297c54d50b1ed7ffd2036464c970b0703",
@@ -98,5 +104,5 @@
       "size": 1131265
     }
   ],
-  "version": "b085d60"
+  "version": "d885457"
 }
