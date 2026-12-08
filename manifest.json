@@ -56,6 +56,12 @@
       "size": 555041
     },
     {
+      "path": "mods/sodium-fabric-0.8.14+mc1.21.1.jar",
+      "url": "pack/mods/sodium-fabric-0.8.14%2Bmc1.21.1.jar",
+      "sha1": "c8de8d4b4d72457addf47d9809002e322ae8c008",
+      "size": 1578357
+    },
+    {
       "path": "mods/Thyagosafio-Emotes-v1.jar",
       "url": "pack/mods/Thyagosafio-Emotes-v1.jar",
       "sha1": "fc5dc9200803387437d9079469b8277ca4dc574b",
@@ -92,5 +98,5 @@
       "size": 1131265
     }
   ],
-  "version": "b836c84"
+  "version": "b085d60"
 }
