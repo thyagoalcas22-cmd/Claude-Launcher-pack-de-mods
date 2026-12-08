@@ -58,8 +58,8 @@
     {
       "path": "mods/Thyagosafio-Emotes-v1.jar",
       "url": "pack/mods/Thyagosafio-Emotes-v1.jar",
-      "sha1": "95322ba354f6f7ee1fdcb01af7814f9701460b7e",
-      "size": 684760
+      "sha1": "fc5dc9200803387437d9079469b8277ca4dc574b",
+      "size": 724895
     },
     {
       "path": "mods/voicechat-fabric-1.21.1-2.6.27.jar",
@@ -86,5 +86,5 @@
       "size": 1131265
     }
   ],
-  "version": "dcbe0cc"
+  "version": "2272464"
 }
