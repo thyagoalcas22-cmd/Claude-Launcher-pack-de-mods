@@ -74,12 +74,6 @@
       "size": 724895
     },
     {
-      "path": "mods/voicechat-fabric-1.21.1-2.6.27.jar",
-      "url": "pack/mods/voicechat-fabric-1.21.1-2.6.27.jar",
-      "sha1": "0b078093df28328d8faa0dc6495969bab5c75707",
-      "size": 5389006
-    },
-    {
       "path": "mods/watermedia-3.0.4.jar",
       "url": "pack/mods/watermedia-3.0.4.jar",
       "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
@@ -104,5 +98,5 @@
       "size": 1131265
     }
   ],
-  "version": "d885457"
+  "version": "243b34e"
 }
