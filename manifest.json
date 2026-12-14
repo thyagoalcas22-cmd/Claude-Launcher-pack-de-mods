@@ -8,12 +8,6 @@
       "size": 600949
     },
     {
-      "path": "mods/claude-voice-1.1.0.jar",
-      "url": "pack/mods/claude-voice-1.1.0.jar",
-      "sha1": "2dba0dcdd5abd494d8a8881c777cafb35ad40a5a",
-      "size": 160956
-    },
-    {
       "path": "mods/claudesafio-4-menu-1.0.0.jar",
       "url": "pack/mods/claudesafio-4-menu-1.0.0.jar",
       "sha1": "4f779122f72f9b20c1817e784719946a682d33f4",
@@ -80,6 +74,12 @@
       "size": 724895
     },
     {
+      "path": "mods/voicechat-fabric-1.21.1-2.6.28.jar",
+      "url": "pack/mods/voicechat-fabric-1.21.1-2.6.28.jar",
+      "sha1": "1913a296f307f554f8956391f442f7f6f1cdb68d",
+      "size": 5389009
+    },
+    {
       "path": "mods/watermedia-3.0.4.jar",
       "url": "pack/mods/watermedia-3.0.4.jar",
       "sha1": "0103c0d7e272b733026d44be0a43e4d8f2d8dc27",
@@ -104,5 +104,5 @@
       "size": 1131265
     }
   ],
-  "version": "566f8dc"
+  "version": "d70a10a"
 }
